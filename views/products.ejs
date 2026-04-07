@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title><%= products %></title>
+</head>
+<body>
+
+<<%- include('partials/header') %>
+
+<% products.forEach(product => { %>
+    <div class="card">
+        <h2><%= product.name %></h2>
+        <p><strong>Price:</strong> $<%= product.price %></p>
+        <p><%= product.description %></p>
+    </div>
+<% }) %>
+
+</body>
+</html>
